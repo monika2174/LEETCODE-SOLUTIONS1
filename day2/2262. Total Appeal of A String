@@ -1,0 +1,14 @@
+class Solution:
+    def appealSum(self, s: str) -> int:
+        last = {}  # char -> last index where it appeared
+        total = 0
+        curr = 0  # total appeal of substrings ending at i
+
+        for i, ch in enumerate(s):
+            prev = last.get(ch, -1)
+            curr += (i - prev)
+            total += curr
+            last[ch] = i
+
+        return total
+        
