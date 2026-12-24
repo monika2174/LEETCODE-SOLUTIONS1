@@ -1,19 +1,20 @@
-# 💻 LeetCode Solutions – Daily Coding Journey
+# 💻 LeetCode Solutions | Problem-Solving Journey
 
 Welcome to my **LeetCode Solutions Repository!**
 
-This repository documents my daily problem-solving journey as I consistently practice Data Structures and Algorithms (DSA) to strengthen my programming skills, improve logical thinking, and prepare for technical interviews.
+This repository contains my solutions to coding problems practiced on LeetCode. It reflects my continuous learning journey in **Data Structures and Algorithms (DSA)**, with a focus on improving problem-solving skills, logical thinking, and coding efficiency.
 
-My goal is to maintain a daily coding streak, solve problems consistently, and continuously improve my problem-solving abilities.
+My aim is to practice consistently, explore different approaches, and strengthen my programming fundamentals while preparing for technical interviews and coding assessments.
 
 ---
 
 ## 🎯 Objectives
 
-- Maintain a consistent daily LeetCode coding streak.
 - Strengthen Data Structures and Algorithms fundamentals.
-- Improve logical thinking and coding efficiency.
-- Explore different approaches to solving problems.
+- Improve logical thinking and problem-solving abilities.
+- Practice writing clean, efficient, and optimized code.
+- Understand different approaches to solving programming challenges.
+- Analyze time and space complexity.
 - Prepare for technical interviews and coding assessments.
 
 ## 🛠️ Languages Used
@@ -26,52 +27,56 @@ My goal is to maintain a daily coding streak, solve problems consistently, and c
 ```text
 LEETCODE-SOLUTIONS1/
 │
-├── day/
-│   └── Daily coding solutions
+├── JavaScript/
+│   └── Problem solutions
 │
-├── day2/
-│   └── Daily coding solutions
+├── Python/
+│   └── Problem solutions
 │
 └── README.md
 ```
 
-Solutions are organized by practice days to make progress easier to track.
+*Solutions are organized to make code easy to navigate and maintain.*
 
-## 📅 Daily Coding Progress
+## 📚 Topics Covered
 
-| Day | Problem | Topic | Status |
-|---|---|---|---|
-| Day 01 | Minimum Deletions | Strings | ✅ Completed |
-| Day 02 | Total Appeal of a String | Strings | ✅ Completed |
-| Day 03 | Upcoming Problem | TBD | ⏳ Upcoming |
+- Arrays and Strings
+- Hash Maps and Sets
+- Searching and Sorting
+- Two Pointers
+- Sliding Window
+- Recursion
+- Dynamic Programming
+- Linked Lists
+- Stacks and Queues
+- Trees and Graphs
 
-*I will continue updating this table as I solve more problems.*
+*Topics will continue to expand as I explore new DSA concepts.*
 
-## 📈 My Coding Goals
+## 📈 Learning Goals
 
-- [x] Start my daily LeetCode journey.
+- [x] Start practicing LeetCode problems.
 - [x] Create a GitHub repository.
-- [x] Upload initial problem solutions.
-- [ ] Maintain a 30-day coding streak.
-- [ ] Complete 100 LeetCode problems.
-- [ ] Practice important DSA patterns.
-- [ ] Improve time and space complexity analysis.
+- [x] Upload initial coding solutions.
+- [ ] Maintain consistent coding practice.
+- [ ] Strengthen core DSA concepts.
+- [ ] Solve 100+ LeetCode problems.
+- [ ] Improve problem-solving speed and efficiency.
+- [ ] Master important DSA patterns.
 
-## 🔗 Coding Profile
+## 🔗 Coding Profiles
 
-- **LeetCode:** https://leetcode.com/u/monikaborra/
-- **GitHub:** https://github.com/monika2174
+- **LeetCode:** [monikaborra](https://leetcode.com/u/monikaborra/)
+- **GitHub:** [monika2174](https://github.com/monika2174)
 
-## 🌱 My Commitment
+## 🌱 My Learning Philosophy
 
-Consistency is more important than perfection.
+I believe consistency, patience, and continuous learning are the keys to becoming a better programmer.
 
-Every problem I solve is an opportunity to learn something new, improve my approach, and become a better problem solver.
+Every coding challenge is an opportunity to learn a new concept, improve logical thinking, and develop a more efficient approach to problem-solving.
 
-I believe that small daily improvements lead to significant long-term growth.
-
-**One Problem at a Time. One Day at a Time. 🚀**
+I am committed to learning, practicing, and growing one problem at a time.
 
 ---
 
-⭐ If you find this repository useful, feel free to explore my solutions!
+⭐ **Keep Learning. Keep Coding. Keep Growing!** 🚀
