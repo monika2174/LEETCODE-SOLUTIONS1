@@ -1,0 +1,25 @@
+class Solution:
+    def maxProfit(self, n: int, edges: List[List[int]], score: List[int]) -> int:
+        pre = [0] * n
+        for u, v in edges:
+            pre[v] |= 1 << u
+
+        size = 1 << n
+        dp = [-10**18] * size
+        dp[0] = 0
+
+        for mask in range(size):
+            if dp[mask] < 0 and mask != 0:
+                continue
+            pos = bin(mask).count('1') + 1  # next position, 1-based
+            for v in range(n):
+                if mask & (1 << v):
+                    continue
+                # all predecessors of v must already be placed
+                if pre[v] & ~mask:
+                    continue
+                new_mask = mask | (1 << v)
+                dp[new_mask] = max(dp[new_mask], dp[mask] + score[v] * pos)
+
+        return dp[size - 1]
+        
