@@ -1,82 +1,54 @@
-# 💻 LeetCode Solutions | Problem-Solving Journey
+# LeetCode Daily Solutions 🚀
 
-Welcome to my **LeetCode Solutions Repository!**
+Welcome to my LeetCode Solutions repository!
 
-This repository contains my solutions to coding problems practiced on LeetCode. It reflects my continuous learning journey in **Data Structures and Algorithms (DSA)**, with a focus on improving problem-solving skills, logical thinking, and coding efficiency.
+This repository showcases my ongoing coding journey, where I regularly solve LeetCode problems and push my solutions to GitHub to track my progress and learning.
 
-My aim is to practice consistently, explore different approaches, and strengthen my programming fundamentals while preparing for technical interviews and coding assessments.
+I have been consistently practicing coding, challenging myself with different problems, and improving my problem-solving skills through hands-on practice.
 
----
+🏆 **Milestone Achieved: LeetCode 100 Days Badge 2026**
 
-## 🎯 Objectives
-
-- Strengthen Data Structures and Algorithms fundamentals.
-- Improve logical thinking and problem-solving abilities.
-- Practice writing clean, efficient, and optimized code.
-- Understand different approaches to solving programming challenges.
-- Analyze time and space complexity.
-- Prepare for technical interviews and coding assessments.
-
-## 🛠️ Languages Used
+## 💻 Programming Languages
 
 - JavaScript
 - Python
 
-## 📂 Repository Structure
+## 🎯 What I'm Working On
 
-```text
-LEETCODE-SOLUTIONS1/
-│
-├── JavaScript/
-│   └── Problem solutions
-│
-├── Python/
-│   └── Problem solutions
-│
-└── README.md
-```
+- Strengthening Data Structures and Algorithms.
+- Improving logical thinking and problem-solving abilities.
+- Understanding multiple approaches to coding problems.
+- Writing clean, efficient, and optimized code.
+- Maintaining consistency through regular coding practice.
 
-*Solutions are organized to make code easy to navigate and maintain.*
-
-## 📚 Topics Covered
+## 📚 Topics Practiced
 
 - Arrays and Strings
 - Hash Maps and Sets
-- Searching and Sorting
 - Two Pointers
 - Sliding Window
-- Recursion
-- Dynamic Programming
+- Searching and Sorting
+- Recursion and Backtracking
 - Linked Lists
 - Stacks and Queues
 - Trees and Graphs
+- Dynamic Programming
+- Other DSA concepts
 
-*Topics will continue to expand as I explore new DSA concepts.*
+## 📈 My Coding Journey
 
-## 📈 Learning Goals
+Coding is a continuous learning process. I regularly solve problems, learn from different approaches, improve my solutions, and maintain my progress through consistent GitHub commits.
 
-- [x] Start practicing LeetCode problems.
-- [x] Create a GitHub repository.
-- [x] Upload initial coding solutions.
-- [ ] Maintain consistent coding practice.
-- [ ] Strengthen core DSA concepts.
-- [ ] Solve 100+ LeetCode problems.
-- [ ] Improve problem-solving speed and efficiency.
-- [ ] Master important DSA patterns.
+This repository represents my dedication, discipline, and commitment to becoming a better problem solver and software developer.
 
 ## 🔗 Coding Profiles
 
 - **LeetCode:** [monikaborra](https://leetcode.com/u/monikaborra/)
 - **GitHub:** [monika2174](https://github.com/monika2174)
-
-## 🌱 My Learning Philosophy
-
-I believe consistency, patience, and continuous learning are the keys to becoming a better programmer.
-
-Every coding challenge is an opportunity to learn a new concept, improve logical thinking, and develop a more efficient approach to problem-solving.
-
-I am committed to learning, practicing, and growing one problem at a time.
+- **LinkedIn:** [Borra Monika](https://www.linkedin.com/in/monikaborra/)
 
 ---
 
-⭐ **Keep Learning. Keep Coding. Keep Growing!** 🚀
+⭐ Thanks for visiting my repository!
+
+**Consistency | Practice | Progress | Growth 🚀**
